@@ -4,7 +4,7 @@
 
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | Tác động tới cả người dùng lẫn người **không dùng** sản phẩm: người đi bộ, người đi xe đạp và tài xế phương tiện xung quanh (nguy cơ thương tích thể chất, tử vong, thiệt hại tài sản khi xe nhận diện hoặc phanh sai); hành khách và tài xế giám sát an toàn (nguy cơ tai nạn, sang chấn tâm lý hoặc trách nhiệm pháp lý); doanh nghiệp vận hành (thiệt hại tài chính, bị đình chỉ cấp phép và mất uy tín). |
+| 2. Mức độ high stakes | Cao. AI trực tiếp điều khiển phương tiện nặng di chuyển trên đường công cộng nên mọi sai sót đều ảnh hưởng tức thì tới tính mạng và sức khỏe con người; người đi đường là bên chịu rủi ro thụ động, không hề biết hệ thống đang quyết định thế nào và không có cách từ chối hay phản đối trước khi sự cố xảy ra. Theo QĐ 33/2026 (slide trang 34), giao thông vận tải cũng thuộc nhóm lĩnh vực có hệ thống AI rủi ro cao. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Dữ liệu vị trí và lịch sử hành trình di chuyển (GPS); hình ảnh, video khuôn mặt người đi đường và biển số xe thu từ camera gắn ngoài xe; hình ảnh, hành vi, ánh mắt của tài xế giám sát hoặc hành khách từ camera trong khoang lái; thông tin tài khoản và thanh toán của khách đặt xe (tham chiếu NĐ 356/2025, Đ.4 — không đưa dữ liệu thật của cá nhân vào bài). |
+| 4. Nhu cầu human review | Cao. Trong giai đoạn thử nghiệm, tài xế giám sát an toàn (safety operator) cần giám sát liên tục và giành quyền lái hoặc phanh khẩn cấp ngay khi xe gặp tình huống ngoại lệ; với đội xe không người lái, đội hỗ trợ vận hành từ xa (remote operator) xử lý các tình huống kẹt hoặc sau va chạm, còn kỹ sư an toàn phải kiểm định độc lập mọi bản cập nhật phần mềm trước khi triển khai rộng. Người giám sát cần đủ thời gian, thông tin cảnh báo rõ ràng, cơ chế chống mất tập trung và quyền dừng xe thực sự. |

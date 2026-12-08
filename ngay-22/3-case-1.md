@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Xe tự lái Cruise kéo lê người đi bộ tại San Francisco (2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC (công ty con của General Motors) · xe robotaxi không người lái sử dụng Hệ thống lái tự động (ADS) |
+| 2. Thời gian, địa điểm / bối cảnh | Ngày 02/10/2023 · San Francisco, California, Mỹ · xe robotaxi không người lái vận hành trên đường công cộng |
+| 3. AI được dùng để làm gì | Tự động nhận diện môi trường xung quanh, điều khiển xe di chuyển, phanh và thực hiện các thao tác xử lý sau va chạm (như tấp lề - pullover maneuver) mà không có tài xế trên xe |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Đã xảy ra: sau khi một ô tô do người lái đâm người đi bộ văng vào làn của xe Cruise, xe Cruise dừng ban đầu nhưng sau đó tự động thực hiện thao tác tấp lề, kéo lê nạn nhân dưới gầm xe gây thương tích nặng; tiếp đó Cruise nộp báo cáo tai nạn cho NHTSA nhưng bỏ sót chi tiết kéo lê người đi bộ, dẫn đến án phạt dân sự của NHTSA và thỏa thuận hoãn truy tố hình sự với Bộ Tư pháp Mỹ (DOJ) |
+| 5. Số liệu có nguồn | Khoảng 20 feet (~6 mét) là quãng đường xe Cruise kéo lê người đi bộ dưới gầm xe sau va chạm ngày 02/10/2023 tại San Francisco [1] <br> 1,5 triệu USD tiền phạt dân sự theo Lệnh đồng thuận (consent order) kéo dài 2 năm (NHTSA có quyền gia hạn thêm năm thứ 3), yêu cầu nộp báo cáo an toàn mỗi 90 ngày do báo cáo thiếu chi tiết theo Lệnh chung thường trực 2021-01 [1] <br> 500.000 USD tiền phạt hình sự theo thỏa thuận hoãn truy tố (deferred prosecution agreement) với Bộ Tư pháp Mỹ do nộp báo cáo sai sự thật nhằm cản trở/ảnh hưởng điều tra liên bang [2] |
+| 6. Nguồn | [1] "NHTSA Announces Consent Order with Cruise After Company Failed to Fully Report Crash Involving Pedestrian" · National Highway Traffic Safety Administration (NHTSA) · 30/09/2024 · https://www.nhtsa.gov/press-releases/nhtsa-announces-consent-order-cruise-after-company-failed-fully-report-crash-involving <br> [2] "Cruise Admits To Submitting A False Report To Influence A Federal Investigation And Agrees To Pay $500,000" · U.S. Attorney's Office, Northern District of California (U.S. Department of Justice) · 14/11/2024 · https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo NHTSA [1] và DOJ [2]): ngày 02/10/2023 xe Cruise kéo lê người đi bộ khoảng 20 feet khi thực hiện thao tác tấp lề sau va chạm; Cruise nộp báo cáo thiếu chi tiết này cho NHTSA và chịu phạt dân sự 1,5 triệu USD kèm lệnh đồng thuận 2 năm [1] và phạt hình sự 500.000 USD [2]. **Nhận định của tôi:** việc hệ thống tự động ưu tiên thao tác tấp lề sau va chạm nghiêm trọng thay vì dừng hẳn cho thấy thiết kế xử lý tình huống ngoại lệ (post-collision) chưa đặt an toàn của người dưới gầm xe lên ưu tiên tuyệt đối; ngoài ra việc che giấu thông tin khi báo cáo làm trầm trọng thêm rủi ro quản trị. **Chưa có bằng chứng:** kiến trúc kỹ thuật chi tiết của mô hình nhận diện (machine learning) hay phần mềm điều khiển bên trong xe Cruise, và tổng số ca lỗi xử lý sau va chạm tương tự trên toàn bộ đội xe Cruise không được công bố trong hai nguồn [1][2]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ngay sau khi xe Cruise phanh dừng vì va chạm với người đi bộ bị hất sang làn, hệ thống ADS tự động kích hoạt thao tác tấp lề (pullover maneuver) trong khi nạn nhân vẫn đang nằm dưới gầm xe |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ (không phải người dùng sản phẩm); người thân của nạn nhân; người tham gia giao thông xung quanh; đội ngũ vận hành và nhân viên Cruise; Cruise LLC và General Motors; cơ quan quản lý (NHTSA) và công chúng |
+| 3. Failure mode | Không chuyển người (Escalation failure) — có căn cứ: sau một va chạm đặc biệt nghiêm trọng với người đi bộ, hệ thống ADS vẫn tiếp tục tự động thực hiện thao tác tấp lề kéo lê nạn nhân thay vì dừng hẳn và chờ con người hoặc lực lượng cứu hộ can thiệp [1] |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: Safety system và Model, vì nguồn [1] mô tả xe vẫn thực hiện thao tác tấp lề sau va chạm trong khi người đi bộ ở dưới gầm xe — gợi ý khả năng thiếu chốt an toàn bắt buộc dừng tuyệt đối sau va chạm (Safety system) và/hoặc mô hình nhận thức không phát hiện được người mắc kẹt dưới gầm (Model), nhưng cả hai nguồn [1][2] không công bố kiến trúc kỹ thuật nội bộ. |
+| 5. Harm xảy ra là gì? | Người đi bộ: thương tích thể chất nặng do bị kéo lê khoảng 20 feet dưới gầm xe (đã xảy ra) [1][2]. Người thân nạn nhân: tổn hại tâm lý và gánh nặng chăm sóc (nguy cơ, nguồn không mô tả chi tiết). Người tham gia giao thông xung quanh: nguy cơ mất an toàn giao thông trong tình huống tương tự (nguy cơ). Cruise LLC và GM: thiệt hại tài chính trực tiếp 1,5 triệu USD phạt dân sự [1] và 500.000 USD phạt hình sự [2], bị siết giám sát 2–3 năm và tổn hại uy tín (đã xảy ra). NHTSA và công chúng: bị cản trở quá trình giám sát an toàn giao thông do báo cáo thiếu trung thực (đã xảy ra) [1][2]. |
+| 6. Harm lens | Injury (tổn hại thể chất) · Financial loss (thiệt hại tài chính) · Accountability / trust loss (tổn hại minh bạch và niềm tin quản lý) |
+| 7. Severity | Nghiêm trọng: nguồn [1] và [2] xác nhận người đi bộ bị kéo lê khoảng 20 feet dưới gầm xe gây thương tích nặng; Cruise chịu tổng cộng 2 triệu USD tiền phạt dân sự và hình sự [1][2] |
+| 8. Scale | 1 người đi bộ bị thương nặng trực tiếp trong sự cố ngày 02/10/2023 [1]; quy mô ảnh hưởng trên toàn đội xe hoặc số tình huống tương tự không được công bố trong nguồn [1][2] |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Nguồn [1] và [2] mô tả rõ hậu quả thương tích nặng và mức phạt 1,5 triệu USD [1] + 500.000 USD [2] nên đủ căn cứ chấm Severity ở mức Nghiêm trọng, đồng thời xác nhận Scale trực tiếp là 1 nạn nhân trong sự cố [1]. Tuy nhiên, cả hai nguồn không công bố tổng số chuyến đi, số sự cố tương tự hay tỷ lệ xảy ra theo thời gian nên Probability và Frequency ghi "Chưa đủ dữ liệu để đánh giá". |
